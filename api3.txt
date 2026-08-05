@@ -1,0 +1,19 @@
+const express = require('express');
+const app = express();
+app.use (express.json());
+
+app.get('/alunos',(req, res) =>{
+    res.send("Lendo dados do banco...");
+})
+
+app.post('/aluno'), (req,res) => {
+  const novoitem = {id: idCounter++, nome: req.body.nome};
+itens.push(novoitem);
+res.status(201).json(novoitem);
+
+}
+
+app.listen(3000,() => {
+   console.log('Servidor rodando na porta 3000');
+});
+
